@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Course Recommender</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="card">
+    <h1>AI Course Recommender</h1>
+
+    <div class="grid">
+        <div>
+            <label>Education Level</label>
+            <select id="education">
+                <option>Select your education level</option>
+                <option>Undergraduate</option>
+                <option>Postgraduate</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Learning Category</label>
+            <select id="category">
+                <option value="">Select your focus area</option>
+                <option value="AI">AI</option>
+                <option value="Web">Web</option>
+                <option value="Cloud">Cloud</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Current Knowledge Level</label>
+            <select id="knowledge">
+                <option value="">Select your level</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Weekly Time Commitment</label>
+            <select>
+                <option>Select available time</option>
+                <option>5-10 hrs</option>
+                <option>10-20 hrs</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Learning Style Preference</label>
+            <div class="radio">
+                <input type="radio" name="style"> Visual
+                <input type="radio" name="style"> Auditory
+                <input type="radio" name="style"> Hands-on
+            </div>
+        </div>
+
+        <div>
+            <label>Primary Learning Goal</label>
+            <select id="goal">
+                <option value="">Select your main goal</option>
+                <option value="Career">Career</option>
+                <option value="Job">Job</option>
+                <option value="Certification">Certification</option>
+                <option value="Research">Research</option>
+            </select>
+        </div>
+    </div>
+
+   <button type="button" onclick="getRecommendation()">
+    GET PERSONALIZED COURSE RECOMMENDATION
+</button>
+
+
+    <div id="result" style="margin-top:20px;">
+    <h3>Recommended Courses</h3>
+    <div id="courseSelectionForm"></div>
+</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
